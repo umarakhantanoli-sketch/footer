@@ -1,0 +1,54 @@
+.two2{
+    background-color: grey;
+    width: 200px;
+    height:100px;
+}
+img{
+    height: 100px;
+    width: 10px;
+}
+.two2 b{
+  position: relative;
+  bottom: 100px;
+  left:20px
+}
+.two3{
+  position: relative;
+  bottom: 100px;
+  left:100px
+
+}
+.three{
+    margin-top: 10px;
+}
+.last1{
+    position: relative;
+    left:7px;
+}
+.footer{
+    display: flex;
+}
+.othertwomain{
+    display: flex;
+}
+.second{
+    position: relative;
+    left: 20px;
+}
+.last{
+    position: relative;
+    left: 50px;
+    top:20px;
+}
+button{
+   background-color: darkred;
+   color: white;
+   border:0px solid darkred;
+   position: relative;
+   bottom:9px;
+   left:30px;
+}
+.twoimages{
+ display: flex;
+ align-items: column;
+}
